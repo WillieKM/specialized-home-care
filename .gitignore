@@ -1,0 +1,4 @@
+.DS_Store
+# Original photos stay on this computer. Phone photos can carry GPS location.
+photos-inbox/*
+!photos-inbox/.gitkeep
