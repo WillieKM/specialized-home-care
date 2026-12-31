@@ -55,6 +55,9 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.08em}
 .inside::before{content:"";opacity:var(--veil,1);position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(255,252,247,.98) 8%,rgba(255,252,247,.86) 30%,rgba(255,252,247,0) 58%)}
 .inside-text{position:absolute;z-index:2;left:var(--gutter);right:var(--gutter);bottom:clamp(2rem,7vh,4.5rem)}
 .inside-text p{margin-top:1.25rem;font-size:1.375rem;line-height:1.5}
+.inside>img{object-position:42% 50%}
+@media (min-width:1001px){.stage .inside::before{background:radial-gradient(ellipse 58% 82% at 0 100%,rgba(255,252,247,.98) 38%,rgba(255,252,247,.8) 62%,rgba(255,252,247,0) 100%)}}
+.inside-text small{display:block;margin-top:.75rem;font-size:1rem}
 .room{position:absolute;z-index:2;right:var(--dr);bottom:var(--db);width:var(--dw);height:var(--dh)}
 .room img{object-position:72% 50%}
 .porch{position:absolute;z-index:5;right:calc(var(--dr) - var(--dw)*.5);bottom:0;width:calc(var(--dw)*2);height:auto;pointer-events:none}
