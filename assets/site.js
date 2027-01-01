@@ -109,7 +109,7 @@
       const msg = `Hello${name ? `, I'm ${name}` : ''}. I'd like to visit Specialized Home Care for ${d.get('who')}. A ${d.get('day')} ${d.get('time')} works best. When could I come by?`;
       note.dataset.time = d.get('time');
       send.href = `sms:+12533441889?&body=${encodeURIComponent(msg)}`;
-      mail.href = `mailto:specializedservices@gmail.com?subject=${encodeURIComponent('Visiting Specialized Home Care')}&body=${encodeURIComponent(msg)}`;
+      mail.href = `mailto:1824specializedservices@gmail.com?subject=${encodeURIComponent('Visiting Specialized Home Care')}&body=${encodeURIComponent(msg)}`;
       copy.textContent = 'Copy message';
       return msg;
     };
